@@ -9,4 +9,5 @@ Try out:
     "AcquisitionFrameRateAbs", arv_option_frequency);
 
 Helpful links:
-[aravis mailing list for framerate support](http://comments.gmane.org/gmane.comp.video.aravis/506)
+
+* [aravis mailing list for framerate support](http://comments.gmane.org/gmane.comp.video.aravis/506)
