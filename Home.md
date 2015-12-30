@@ -11,3 +11,4 @@ Try out:
 Helpful links:
 
 * [aravis mailing list for framerate support](http://comments.gmane.org/gmane.comp.video.aravis/506)
+* [genicam introduction](http://cdn.metricmarketing.ca/www.machinevision.ca/files/Support_Documents_and_Downloads/AF00005601_GenICam_-_The_New_Programming_Interface_Standard_for_Cameras_-_White_Paper.pdf?this=that)
